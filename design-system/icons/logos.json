@@ -39,6 +39,14 @@
       "count": 36,
       "exported": "2026-11-12",
       "note": "칸 200×60(여백 포함). 로고는 비율을 지키고 눈으로 볼 때 크기가 비슷하도록 맞춤. 수협 · H에너지 · 에스와이전기는 이미지 원본뿐이라 SVG 안에 그림 파일이 들어 있음. 한국환경산업기술원(2026-11-11 추가) · 빅웨이브(기후변화청년모임)는 원본 PDF 벡터·그라데이션 그대로 (2026-11-12). 빅웨이브 흰색판은 어두운 바탕용(모든 면 #fff). 한국수자원공사(2026-11-18 추가)는 원본 PDF 벡터, 그라데이션 2개는 원본 CMYK 정의로 다시 만든 진짜 그라데이션, 심볼 높이는 과학기술정보통신부 · 기후에너지환경부 태극 심볼(27.7)에 맞춤. 한국일보(2026-11-18 추가)는 원본 SVG 벡터 그대로(검정 한 색) · 빅웨이브 남색 글자판(2026-11-18 추가)은 원본 PDF(기후변화청년모임.pdf) 오른쪽 아래 가로형 — 그라데이션판과 모양이 같고 국문 글자만 남색 #1B3E93(CMYK 100·88·0·6) 한 색, 심볼은 그라데이션 그대로 · 엔지니어링공제조합(2026-11-18 추가)은 원본 SVG(엔지니어링공제_Logo.svg)를 피그마에 파일 그대로 올린 벡터(경로 다시 입력 없음) — 원본 191×26 틀째 한 비율(0.7809)로 줄임(가로 · 세로 · 간격 비율 그대로), 칸을 줄이면 로고도 같은 비율로 줄어듦, #1E4897 · 빨간 점 #C7000B · IGC인증원 인증마크 3종(2026-11-19 추가 — ISO 9001 · ISO 14001 · ISO 27001, 인증서 3장에 하나씩)은 IGC 인증원이 고객용으로 배포한 원본(일러스트레이터 PDF) 벡터 그대로, 높이 40. IGC 규정상 제공한 모양 그대로만 쓸 수 있어 색 · 모양을 바꾸지 않는다. 인증서 유효기간 2029.06.07"
+    },
+    {
+      "label": "은행 로고",
+      "product": "common",
+      "set": "Icon/40/ic_banklogo",
+      "count": 20,
+      "exported": "2026-12-14",
+      "note": "칸 40×40. 벡터 로고는 SVG, 피그마에 그림 파일로 들어 있는 6개(토스뱅크 · iM뱅크 · SC제일은행 · 수협은행 · 새마을금고 · 저축은행중앙회)는 PNG 120×120(3배) — 가장자리 흰 바탕은 투명으로. 부산은행 · 경남은행은 같은 BNK 로고. 왓핀 은행 고르기 창(로고 24)에 씀"
     }
   ],
   "logos": [
@@ -633,6 +641,206 @@
       "width": 200,
       "height": 60,
       "file": "logo/ic_partnerlogo_igc_iso27001.svg"
+    },
+    {
+      "id": "4318:206",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_kb",
+      "figma": "Icon/40/ic_banklogo · 회사=KB국민은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_kb.svg"
+    },
+    {
+      "id": "4318:207",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_shinhan",
+      "figma": "Icon/40/ic_banklogo · 회사=신한은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_shinhan.svg"
+    },
+    {
+      "id": "4318:208",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_nh",
+      "figma": "Icon/40/ic_banklogo · 회사=NH농협은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_nh.svg"
+    },
+    {
+      "id": "4318:209",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_ibk",
+      "figma": "Icon/40/ic_banklogo · 회사=IBK기업은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_ibk.svg"
+    },
+    {
+      "id": "4318:210",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_kdb",
+      "figma": "Icon/40/ic_banklogo · 회사=KDB",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_kdb.svg"
+    },
+    {
+      "id": "4318:211",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_kakaobank",
+      "figma": "Icon/40/ic_banklogo · 회사=카카오뱅크",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_kakaobank.svg"
+    },
+    {
+      "id": "4318:212",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_kbank",
+      "figma": "Icon/40/ic_banklogo · 회사=케이뱅크",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_kbank.svg"
+    },
+    {
+      "id": "4318:213",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_tossbank",
+      "figma": "Icon/40/ic_banklogo · 회사=토스뱅크",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_tossbank.png"
+    },
+    {
+      "id": "4318:214",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_imbank",
+      "figma": "Icon/40/ic_banklogo · 회사=iM뱅크",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_imbank.png"
+    },
+    {
+      "id": "4318:215",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_busan",
+      "figma": "Icon/40/ic_banklogo · 회사=부산은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_busan.svg"
+    },
+    {
+      "id": "4318:228",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_kyongnam",
+      "figma": "Icon/40/ic_banklogo · 회사=경남은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_kyongnam.svg"
+    },
+    {
+      "id": "4318:229",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_kwangju",
+      "figma": "Icon/40/ic_banklogo · 회사=광주은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_kwangju.svg"
+    },
+    {
+      "id": "4318:230",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_jeonbuk",
+      "figma": "Icon/40/ic_banklogo · 회사=전북은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_jeonbuk.svg"
+    },
+    {
+      "id": "4318:231",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_jeju",
+      "figma": "Icon/40/ic_banklogo · 회사=제주은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_jeju.svg"
+    },
+    {
+      "id": "4318:232",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_sc",
+      "figma": "Icon/40/ic_banklogo · 회사=SC제일은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_sc.png"
+    },
+    {
+      "id": "4318:233",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_suhyup",
+      "figma": "Icon/40/ic_banklogo · 회사=수협은행",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_suhyup.png"
+    },
+    {
+      "id": "4318:234",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_kfcc",
+      "figma": "Icon/40/ic_banklogo · 회사=새마을금고",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_kfcc.png"
+    },
+    {
+      "id": "4318:235",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_cu",
+      "figma": "Icon/40/ic_banklogo · 회사=신협",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_cu.svg"
+    },
+    {
+      "id": "4318:236",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_nfcf",
+      "figma": "Icon/40/ic_banklogo · 회사=산림조합중앙회",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_nfcf.svg"
+    },
+    {
+      "id": "4318:237",
+      "group": "은행 로고",
+      "product": "common",
+      "name": "ic_banklogo_fsb",
+      "figma": "Icon/40/ic_banklogo · 회사=저축은행중앙회",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_banklogo_fsb.png"
     }
   ]
 }

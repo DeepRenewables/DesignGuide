@@ -759,11 +759,11 @@ ${SPEC_TYPE.map(([k, a, b, c, d]) => `            <tr><td>${k}</td><td>${a}</td>
         <div class="callout callout--gray"><div><span class="callout__title">참고</span>필요할 때 쓰는 회색 바탕 설명 상자입니다.</div></div>
       </div>
       <p class="text-body-2 g-muted g-note">세 프로덕트가 같은 부품을 씁니다 — 위에서 프로덕트를 바꾸면 버튼 · 라벨 색이 그 브랜드 색으로 바뀌고, 아래 사용 예도 그 프로덕트 것으로 바뀝니다 (피그마 Callout › 사용 예 Brand=Solarlease · Wattfin · Deeprenewables)</p>
-      <p class="text-body-2 g-muted g-note">사용 예 — ① 제목 없음 · ② 본문 안 '라벨 값' 줄(라벨 .callout__label = 굵게 + 브랜드 글자색, 값 .callout__value = 굵게 + 기본 글자색) · ③ 버튼 있는 형태(.callout__actions — 문장 아래 12 · 버튼 사이 8 · 가운데, 버튼은 한 단계 작은 .btn--md 40)</p>
+      <p class="text-body-2 g-muted g-note">사용 예 — ① 제목 없음 · ② 본문 안 '라벨 값' 줄(라벨 .callout__label = 굵게 + 브랜드 글자색, 값 .callout__value = 굵게 + 기본 글자색) · ③ 버튼 있는 형태(.callout__actions — 문장 아래 12 · 버튼 사이 8 · 가운데, 버튼은 Size=S .btn--xs 32 — 2026-12-15 디자인팀: 전 .btn--md 40)</p>
 ${CALLOUT_USES.map((u) => `      <div class="g-grid-2" id="callout-plain-${u.product}" data-only-product="${u.product}">
         <div class="callout callout--error"><div>${u.one}</div></div>
         <div class="callout callout--info"><div><span class="callout__title">${u.twoTitle}</span><span class="callout__label">이름</span> <b class="callout__value">김디자</b><br><span class="callout__label">휴대폰 번호</span> <b class="callout__value">010-9876-5432</b><br>${u.twoBody}</div></div>
-        <div class="callout callout--info"><div><span class="callout__title">${u.threeTitle}</span>${u.threeBody}<div class="callout__actions"><a class="btn btn--primary btn--md" href="#callout">${u.b1}</a><a class="btn btn--secondary btn--md" href="#callout">${u.b2}</a></div></div></div>
+        <div class="callout callout--info"><div><span class="callout__title">${u.threeTitle}</span>${u.threeBody}<div class="callout__actions"><a class="btn btn--primary btn--xs" href="#callout">${u.b1}</a><a class="btn btn--secondary btn--xs" href="#callout">${u.b2}</a></div></div></div>
       </div>`).join('\n')}
     </section>
 

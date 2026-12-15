@@ -14,7 +14,8 @@
       "logos": "197:1838",
       "images": "4006:9",
       "sns": "3554:383",
-      "dim": "4242:1652"
+      "dim": "4242:1652",
+      "popup": "4414:1901"
     }
   },
   "default": {
@@ -1517,6 +1518,98 @@
         "homepage"
       ],
       "text": "글자 줄바꿈 규칙: ① 한글은 낱말(띄어쓰기) 단위로만 줄을 바꿈 — 한 낱말이 칸보다 길 때(긴 주소 · 영문)만 그 안에서 넘김 ② 제목은 두 줄이 되면 줄 길이를 고르게 ③ 문단 끝 줄에 낱말 하나만 홀로 남지 않게 ④ 두 문장 이상인 가운데 정렬 안내문은 문장 끝에서 줄바꿈. 반응형에서 뜻 중간에 줄이 넘어가지 않게"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "수정",
+      "products": [
+        "common"
+      ],
+      "formats": [
+        "homepage"
+      ],
+      "text": "입력창 ↔ 버튼 간격 다시 나눔: 폼 맨 아래 제출 버튼([로그인] · [회원가입] · [비밀번호 바꾸기] 등)은 마지막 입력칸과 24(spacing/lg), 입력칸에 붙은 인증 버튼([인증 코드 받기] · [확인])만 8(spacing/xs). 12-11 에 모두 8 로 했다가 제출 버튼이 입력칸에 너무 붙어 보여 되돌림"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "추가",
+      "products": [
+        "wattfin"
+      ],
+      "formats": [
+        "homepage"
+      ],
+      "text": "스크롤바 가이드 추가: 정관 전문처럼 안쪽에서 스크롤되는 글 상자는 회색 길(트랙) · 세로선 없이 양 끝이 둥근 회색 막대만 보이게(보이는 굵기 8 · 위아래 16 띄움), 상자 둥근 모서리는 그대로. 컴퓨터(마우스 · 트랙패드)에서만 이 모양이고 휴대폰 · 태블릿은 기기 기본 막대. 피그마 3. Component › Scrollbar. 지금은 왓핀 조합원 가입의 정관 상자에만 씀"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "추가",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "텍스트 버튼에 밑줄 모양 추가: 꽉 찬 버튼(CTA) 바로 아래에 놓는 텍스트 버튼은 밑줄을 긋고(글자와 2 띄움 · 끊김 없이) 버튼과 16 띄움. 글자 크기 · 색은 일반 텍스트 버튼과 같은 14 Medium · 남색. 예: 로그인 아래 [아이디(이메일) 찾기 | 비밀번호 재설정 | 회원가입], 상품 가입 [금액, 받는 방식 다시 정하기]. 피그마 3. Component › Button 의 Variant=Text_underline. 화살표 붙은 텍스트 버튼과 나눠 쓰는 기준은 정리 중"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "수정",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "아코디언 펼침 표시(+ / –) 위치 변경: 제목 왼쪽 → 제목 오른쪽 끝. 회원가입 약관 동의 · 조합원 정관 확인 · 상품 가입 필수 확인 · 알림함 · 자주 묻는 질문 등 모든 아코디언에 같이 적용. 피그마 3. Component › Accordion (닫힘 · 열림)"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "수정",
+      "products": ["wattfin"],
+      "formats": ["homepage"],
+      "text": "정보 줄 목록(이름 · 값 줄) 첫 줄 위에도 선: 묶음 제목 바로 아래 첫 줄 위에 선 1(border/default)을 그어 줄마다 위아래가 선으로 닫히게. 예: 왓핀 조합원 가입 ② 신청인 · 출자 신청, ③ 가입신청서, ④ 가입 신청 내용 확인. 피그마 3. Component › Sample 「조합원가입-신청내용확인」(조합 예시에 넣음)"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "수정",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "입력창 읽기 전용(DB 에서 불러온 값) 모양을 피그마에 맞춤: 바탕 연한 회색(bg/disabled) · 글 회색(text/tertiary) · 테두리 그대로(전: 홈페이지 코드만 바탕 bg/input). 피그마 3. Component › Input/Inner State=read only · Input/Field Form=Disabled/ReadOnlyDB. 왓핀 문의하기의 로그인 회원 「작성자」 칸에 처음 씀"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "추가",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "은행 로고 20개 추가(KB국민 · 신한 · NH농협 · IBK기업 · KDB · 카카오뱅크 · 케이뱅크 · 토스뱅크 · iM뱅크 · 부산 · 경남 · 광주 · 전북 · 제주 · SC제일 · 수협 · 새마을금고 · 신협 · 산림조합 · 저축은행중앙회). 칸 40×40, 그림 파일로만 있는 6개는 PNG. 피그마 2. Element › Icon_Logo › Icon/40/ic_banklogo. 왓핀 은행 고르기 창에서 이름 왼쪽 24 로 씀 — 로고가 없는 은행 · 증권사는 회색 동그라미"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "수정",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "선택 상자 펼친 목록(6줄 넘으면 안쪽 스크롤)의 스크롤바: 트랙 · 세로선 없이 막대만 — 얇게 · 색 border/strong · 트랙 투명(정관 상자와 같은 색) · 막대는 목록 위 · 아래 · 오른쪽 끝에서 8(spacing/xs) 띄움. 전: 회색 트랙 + 왼쪽 세로선. 크롬 · 엣지 PC 만(다른 브라우저 · 휴대폰은 시스템 목록 그대로). 피그마 3. Component › Input/dropdown State=Open 은 그대로. 왓핀 문의하기 「문의 종류」에서 처음 씀"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "추가",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "배지 Brand 색 코드 추가(.badge--brand): 바탕 bg/brand-subtle · 글 text/brand. 피그마 3. Component › Segment/25/Badge Color=Brand. 왓핀 마이왓핀 성장 단계 「Lv.1 새싹」에 처음 씀(전: 진한 바탕 primary)"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "추가",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "팝업 가이드 추가: 화면을 어둡게 덮고 띄우는 팝업 창(안내 · 확인)과 아래에서 올라오는 바텀 시트(은행 고르기 등). 휴대폰은 창 폭 = 화면 − 32 · 버튼 세로, 컴퓨터는 창 400 · 버튼 가로. 바텀 시트는 컴퓨터에서 가운데 창(폭 560)으로 바뀜. 피그마 3. Component › Popup. 왓핀 안내 창 · 은행 고르기 창의 지금 모양을 정리한 것(공통 코드 부품은 아직 없음)"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "수정",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "콜아웃 버튼 있는 형태의 버튼 크기 Size=40(높이 40 · 좌우 24 · 글자 16) → Size=S(높이 32 · 좌우 8 · 글자 14 Bold) — Solid + Ghost 둘이든 Ghost 하나든 모두. 피그마 3. Component › Callout 부품 · 사용 예(왓핀 · 솔라리스 · 딥리뉴어블스)도 Size=S. 왓핀 마이왓핀 빈 화면(내 계약 · 입금 · 정산 내역)을 콜아웃으로 바꾸면서 버튼이 커 보여 줄임"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "수정",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "배지 코드(.badge)를 피그마 Segment/25/Badge 와 같게: 높이 25 고정 · 글자 Bold → 위아래 4 · 좌우 8 · caption-1 Regular 12/18(높이 26). 피그마는 그대로 · 모든 배지 색(Primary · Gray · Warning · Success · Error · Brand)에 같이 적용"
     }
   ],
   "apply": {
