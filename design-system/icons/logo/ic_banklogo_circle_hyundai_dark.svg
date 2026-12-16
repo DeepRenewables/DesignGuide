@@ -1,0 +1,17 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(-528 -696)">
+<g clip-path="url(#clip96_399_83)">
+<circle cx="548" cy="716" r="20" fill="#0A2972"/>
+<g>
+<path d="M552.21 713.251V718.185H554.447L560.007 713.251H552.21Z" fill="#D5B45C"/>
+<path d="M550.728 704.045L545.797 708.419V711.766H550.728V704.045Z" fill="#D5B45C"/>
+<path d="M541.57 713.251L536.014 718.181L545.799 718.183V727.967L550.731 723.595V713.251H541.57Z" fill="white"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip96_399_83">
+<rect width="40" height="40" fill="white" transform="translate(528 696)"/>
+</clipPath>
+</defs>
+</svg>

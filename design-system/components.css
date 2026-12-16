@@ -42,6 +42,7 @@
           mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'><path d='M5 3L12 7.93091L5 13' stroke='black' stroke-width='1.5' stroke-linecap='round'/></svg>") center / contain no-repeat;
 }
 .btn--text.btn--arrow { gap: var(--spacing-none); }   /* 글자와 아이콘 사이 0 — 피그마 Button Variant=Text · Size=S · Icon=Right 도 0 (2026-11-06 피그마 4 → 0) */
+.btn--text-gray { color: var(--color-text-tertiary); }   /* 피그마 Button Variant=Text_underline_gray(2026-12-16): 중요도 한 단계 낮은 텍스트 버튼 — 글자 text/tertiary(탈퇴처럼). .btn--text.btn--underline 과 함께. 비활성은 아래 .btn--text:disabled(text/disabled-subtle) 그대로 */
 /* + 아이콘 버튼 (2026-11-06) — 피그마 Button Ghost · Size=40 · Icon=On: 글자 왼쪽에 Icon/16/ic_plus, 아이콘 ↔ 글자 4. 글자색(currentColor)으로 칠한다 */
 .btn--plus { gap: var(--spacing-xxs); }
 .btn--icon-right::before { order: 1; }   /* 아이콘을 글자 오른쪽으로 — 피그마 Button Icon=Right (2026-11-06) */
@@ -55,7 +56,7 @@
 .btn:disabled, .btn[aria-disabled="true"] { background: var(--color-text-disabled-subtle); color: var(--color-text-inverse); border-color: transparent; cursor: not-allowed; filter: none; }
 .btn--secondary:disabled, .btn--secondary[aria-disabled="true"],
 .btn--ghost-gray:disabled, .btn--ghost-gray[aria-disabled="true"] { background: var(--color-bg-default); color: var(--color-text-disabled-subtle); border-color: var(--color-text-disabled-subtle); }
-.btn--text:disabled, .btn--text[aria-disabled="true"] { background: transparent; color: var(--color-text-disabled-subtle); }   /* 텍스트 버튼은 상자 없이 글자만 흐리게 — 피그마 Text 에는 Disabled 상태가 없어 Ghost 비활성 글자색을 따름 */
+.btn--text:disabled, .btn--text[aria-disabled="true"] { background: transparent; color: var(--color-text-disabled-subtle); }   /* 텍스트 버튼은 상자 없이 글자만 흐리게 — 피그마 Text_underline · State=Disabled(2026-12-16) 글자 text/disabled-subtle. 회색(.btn--text-gray)도 같다 */
 .btn--tonal:disabled, .btn--tonal[aria-disabled="true"] { background: var(--color-bg-disabled); color: var(--color-text-disabled); }   /* 피그마 Tonal · Disabled: 바탕 bg/disabled · 글자 text/disabled (2026-12-11) */
 .btn--xs { height: var(--spacing-32); padding-inline: var(--spacing-xs); border-radius: var(--radius-control-small); font-size: var(--font-size-button-s); line-height: var(--font-line-height-button-s); }   /* 피그마 Button Size=S: 높이 32 · 좌우 8 · 둥글기 4 · 글자 button-s/Bold 14/20 (2026-12-10 — 머티리얼 XS 버튼(32)과 같은 글자. 전: label-1 15/21) */
 .btn--sm { height: 36px; padding-inline: var(--spacing-md); font-size: var(--font-size-body-2); }
@@ -121,7 +122,7 @@
 .input:-webkit-autofill, .input:-webkit-autofill:hover, .input:-webkit-autofill:focus { -webkit-text-fill-color: var(--color-text-strong); -webkit-box-shadow: 0 0 0 1000px var(--color-bg-default) inset; }
 .input[aria-invalid="true"] { border-color: var(--color-text-error); }
 .input:disabled { background: var(--color-bg-disabled); color: var(--color-text-disabled); border-color: var(--color-border-default); }
-input.input:read-only:not(:disabled), textarea.input:read-only:not(:disabled) { background: var(--color-bg-disabled); color: var(--color-text-tertiary); }   /* 읽기 전용(DB 에서 불러온 값) — 피그마 Input/Inner State=read only · Input/Field Form=Disabled/ReadOnlyDB: 바탕 bg/disabled · 글 text/tertiary · 테두리 그대로(2026-12-14 피그마에 맞춤 — 전: 바탕 bg/input). select 는 항상 :read-only 라 제외 */
+input.input:read-only:not(:disabled), textarea.input:read-only:not(:disabled) { background: var(--color-bg-disabled); color: var(--color-text-tertiary); pointer-events: none; user-select: none; -webkit-user-select: none; }   /* 읽기 전용(DB 에서 불러온 값) — 피그마 Input/Inner State=read only · Input/Field Form=Disabled/ReadOnlyDB: 바탕 bg/disabled · 글 text/tertiary · 테두리 그대로(2026-12-14 피그마에 맞춤 — 전: 바탕 bg/input). select 는 항상 :read-only 라 제외. 2026-12-16 디자인팀: Disabled 와 같이 누르거나 글자를 고를 수 없게(pointer-events · user-select none) */
 .input--sm { height: var(--control-height-sm); }
 textarea.input { height: auto; min-height: 180px; padding-block: var(--spacing-md); resize: vertical; }   /* 피그마 TextArea: 입력 상자 높이 180 · 위아래 16 · 좌우 12 (2026-11-03) */
 .field__help { font-size: var(--font-size-label-2); line-height: var(--font-line-height-label-2); color: var(--color-text-tertiary); }
@@ -328,7 +329,14 @@ textarea.input { height: auto; min-height: 180px; padding-block: var(--spacing-m
     .input--select option:is(:hover, :focus-visible) { background: var(--color-bg-disabled); outline: none; }
     .input--select option:disabled { color: var(--color-text-placeholder); }
     .input--select option[value=""]:disabled { display: none; }   /* '선택' 안내 문구는 목록에 넣지 않음 (피그마 State=Open). 다른 브라우저는 <option value="" disabled hidden> 으로 숨긴다 */
-    .input--select.input--xs option { padding: var(--spacing-xs) var(--spacing-sm); }
+    /* 2026-12-16 디자인팀: 높이 32 선택 상자(.input--xs)는 펼친 목록도 닫힌 칸 크기에 맞춤 — 둥글기 4(radius/control-small) · 한 줄 32 · 스크롤바 띄움 4(spacing/xxs).
+       56 칸 목록(피그마 Input/dropdown State=Open — 둥글기 8 · 한 줄 55 · 띄움 8)을 32 칸에 맞게 줄인 것. 예: 약관 · 처리방침 「판」 고르기. 전: 둥글기 8 · 한 줄 37 · 띄움 8 */
+    .input--select.input--xs::picker(select) {
+      border-radius: var(--radius-control-small);
+      border-width: var(--spacing-xxs) var(--spacing-xxs) var(--spacing-xxs) 1px;
+      max-block-size: calc(var(--spacing-32) * 6 + var(--spacing-xxs) * 2);
+    }
+    .input--select.input--xs option { padding: calc((var(--spacing-32) - var(--font-line-height-label-1)) / 2) var(--spacing-sm); }
   }
 }
 

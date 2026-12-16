@@ -436,11 +436,15 @@ const isLightIcon = (svg) => {
   return ls.length > 0 && ls.every((v) => v >= 0.8);
 };
 const iconCard = (i) => {
-  const svg = readFileSync(join(root, 'icons', i.file), 'utf8');
-  return `<div class="g-icon${i.dark || isLightIcon(svg) ? ' g-icon--dark' : ''}" data-search="${(i.name + ' ' + i.figma + ' ' + (i.group || '')).toLowerCase()}">
-          <div class="g-icon__tile"><img src="data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}" width="${i.width}" height="${i.height}" alt="${i.name}" data-file="${i.size ? `${i.name}_${i.size}` : i.name}"></div>
+  // 그림 파일(.png) 로고는 PNG 로 넣는다 — SVG 로 읽어 넣으면 갤러리에서 깨진 그림으로 보인다 (2026-12-16)
+  const png = i.file.endsWith('.png');
+  const buf = readFileSync(join(root, 'icons', i.file));
+  const svg = png ? '' : buf.toString('utf8');
+  // dark 를 적어 두면(true · false) 그대로 따르고, 없으면 그림 색을 보고 정한다 — 원형 은행 로고 Light 판이 밝은 색이어도 밝은 칸에 놓이게 (2026-12-16)
+  return `<div class="g-icon${(i.dark ?? isLightIcon(svg)) ? ' g-icon--dark' : ''}" data-search="${(i.name + ' ' + i.figma + ' ' + (i.group || '')).toLowerCase()}">
+          <div class="g-icon__tile"><img src="${png ? `data:image/png;base64,${buf.toString('base64')}` : `data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}`}" width="${i.width}" height="${i.height}" alt="${i.name}" data-file="${i.size ? `${i.name}_${i.size}` : i.name}"></div>
           <div class="g-icon__meta"><code class="g-icon__name">${i.name.replace(/_/g, '_<wbr>')}</code><span class="text-caption-2 g-muted">${i.figma}</span><span class="text-caption-2 g-muted">${i.width}×${i.height}px${i.duplicateOf ? ' · <b>피그마에 같은 아이콘이 하나 더 있음</b>' : ''}</span></div>
-          <div class="g-icon__actions"><button class="btn btn--secondary btn--sm" data-dl="png">PNG 다운로드</button><button class="btn btn--secondary btn--sm" data-dl="svg">SVG 다운로드</button></div>
+          <div class="g-icon__actions"><button class="btn btn--secondary btn--sm" data-dl="png">PNG 다운로드</button>${png ? '' : '<button class="btn btn--secondary btn--sm" data-dl="svg">SVG 다운로드</button>'}</div>
         </div>`;
 };
 const iconView = `

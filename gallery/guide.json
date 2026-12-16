@@ -1602,14 +1602,14 @@
       "type": "수정",
       "products": ["common"],
       "formats": ["homepage"],
-      "text": "콜아웃 버튼 있는 형태의 버튼 크기 Size=40(높이 40 · 좌우 24 · 글자 16) → Size=S(높이 32 · 좌우 8 · 글자 14 Bold) — Solid + Ghost 둘이든 Ghost 하나든 모두. 피그마 3. Component › Callout 부품 · 사용 예(왓핀 · 솔라리스 · 딥리뉴어블스)도 Size=S. 왓핀 마이왓핀 빈 화면(내 계약 · 입금 · 정산 내역)을 콜아웃으로 바꾸면서 버튼이 커 보여 줄임"
+      "text": "배지 코드(.badge)를 피그마 Segment/25/Badge 와 같게: 높이 25 고정 · 글자 Bold → 위아래 4 · 좌우 8 · caption-1 Regular 12/18(높이 26). 피그마는 그대로 · 모든 배지 색(Primary · Gray · Warning · Success · Error · Brand)에 같이 적용"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "type": "수정",
-      "products": ["common"],
-      "formats": ["homepage"],
-      "text": "배지 코드(.badge)를 피그마 Segment/25/Badge 와 같게: 높이 25 고정 · 글자 Bold → 위아래 4 · 좌우 8 · caption-1 Regular 12/18(높이 26). 피그마는 그대로 · 모든 배지 색(Primary · Gray · Warning · Success · Error · Brand)에 같이 적용"
+      "products": ["solarlease"],
+      "formats": ["common"],
+      "text": "솔라리스협동조합 로고를 새 로고로 바꿈 — 솔라리스 로고 v1.4.0 기준, 「솔라리스협동조합」을 띄어쓰기 없이 붙여 씀(전: 「솔라리스 협동조합」). 컬러 · 흰색 2종, 높이 50 그대로 · 가로 426.54 → 409.45. 피그마 2. Element › Icon_Logo › Icon/50/ic_solaleaseCooplogo, 갤러리 아이콘 · 로고도 새 파일로"
     }
   ],
   "apply": {
