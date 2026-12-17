@@ -716,6 +716,7 @@ ${SPEC_TYPE.map(([k, a, b, c, d]) => `            <tr><td>${k}</td><td>${a}</td>
         <div class="card"><div class="card__title">기본 카드</div><p class="card__desc">shadow/sm · radius/card · 배경 bg/card. 다크는 그림자 대신 1px 테두리(border/elevation)</p></div>
         <div class="card card--outlined shadow-md"><div class="card__title">Outlined + shadow/md</div><p class="card__desc">다크에서는 그림자 대신 1px 테두리(border/elevation)</p></div>
         <div class="card card--subtle"><div class="card__title">Subtle</div><p class="card__desc">bg/subtle 배경</p></div>
+        <div class="card card--compact"><div class="card__title">Compact (촘촘한 카드)</div><p class="card__desc">안쪽 여백 12(spacing/sm) · 정보 줄이 많은 본문(왓핀 마이왓핀)용 · 피그마 Variant=Compact</p></div>
         <div class="card card--kpi"><p class="card__desc">누적 발전량</p><div class="card__value">1,284 MWh</div><span class="text-caption-1 card__delta-up">▲ 12.4% 전월 대비</span></div>
         <div class="card card--kpi"><p class="card__desc">월 정산 이자</p><div class="card__value">₩ 3,920,000</div><span class="text-caption-1 card__delta-down">▼ 2.1%</span></div>
         <div class="card shadow-lg"><div class="card__title">shadow/lg</div><p class="card__desc">key + ambient 2겹</p></div>
