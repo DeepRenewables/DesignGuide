@@ -770,6 +770,11 @@ ${CALLOUT_USES.map((u) => `      <div class="g-grid-2" id="callout-plain-${u.pro
         <div class="callout callout--info"><div><span class="callout__title">${u.twoTitle}</span><span class="callout__label">이름</span> <b class="callout__value">김디자</b><br><span class="callout__label">휴대폰 번호</span> <b class="callout__value">010-9876-5432</b><br>${u.twoBody}</div></div>
         <div class="callout callout--info"><div><span class="callout__title">${u.threeTitle}</span>${u.threeBody}<div class="callout__actions"><a class="btn btn--primary btn--xs" href="#callout">${u.b1}</a><a class="btn btn--secondary btn--xs" href="#callout">${u.b2}</a></div></div></div>
       </div>`).join('\n')}
+      <p class="text-body-2 g-muted g-note">장문 — 본문이 세 문장 이상이거나 목록이 있으면 본문 왼쪽 정렬(.callout--left · 2026-12-18 디자인팀). 제목 · 버튼은 가운데 그대로, 짧은 안내(한두 문장)는 기본(가운데)</p>
+      <div class="g-grid-2" id="callout-left">
+        <div class="callout callout--info"><div><span class="callout__title">기본 — 가운데</span>소득세법에 따라 정산금에서 세금을 떼고(원천징수) 신고하기 위해 받습니다. 법령에 근거해 받으므로 따로 동의를 받지 않습니다. 보관 기간은 조합 개인정보처리방침을 따릅니다. 청약을 철회하거나 입금되지 않아 계약이 끝나면 지웁니다.</div></div>
+        <div class="callout callout--info callout--left"><div><span class="callout__title">장문 — 본문 왼쪽(.callout--left)</span>소득세법에 따라 정산금에서 세금을 떼고(원천징수) 신고하기 위해 받습니다. 법령에 근거해 받으므로 따로 동의를 받지 않습니다. 보관 기간은 조합 개인정보처리방침을 따릅니다. 청약을 철회하거나 입금되지 않아 계약이 끝나면 지웁니다.</div></div>
+      </div>
     </section>
 
     <section class="g-section">

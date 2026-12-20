@@ -2242,6 +2242,15 @@
           mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'><path d='M5 3L12 7.93091L5 13' stroke='black' stroke-width='1.5' stroke-linecap='round'/></svg>") center / contain no-repeat;
 }
 .btn--text.btn--arrow { gap: var(--spacing-none); }   /* 글자와 아이콘 사이 0 — 피그마 Button Variant=Text · Size=S · Icon=Right 도 0 (2026-11-06 피그마 4 → 0) */
+/* 굵은 화살표 (2026-12-18) — 피그마 Icon/16/ic_arrow_right_bold: 모양은 ic_arrow_right 그대로 · 선 굵기 2(전 1.5) · 선 끝 · 꺾이는 곳 둥글게. .btn--arrow 와 함께 쓴다 */
+.btn--arrow-bold::after { -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'><path d='M5 3L12 7.93091L5 13' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>"); mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'><path d='M5 3L12 7.93091L5 13' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>"); }
+/* 왼쪽(이전) 화살표 (2026-12-18) — 피그마 Button Variant=Text · Size=S · Icon=Left + Icon/16/ic_arrow_left(ic_arrow_right 를 좌우로 뒤집은 꼴). 글자 왼쪽 · 뒤로 가는 텍스트 버튼(예: 「이전 달」). .btn--arrow 와 함께 쓰지 않는다 */
+.btn--arrow-left::before {
+  content: ""; flex: none; width: var(--spacing-md); height: var(--spacing-md); background: currentColor;
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'><path d='M11 3L4 7.93091L11 13' stroke='black' stroke-width='1.5' stroke-linecap='round'/></svg>") center / contain no-repeat;
+          mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'><path d='M11 3L4 7.93091L11 13' stroke='black' stroke-width='1.5' stroke-linecap='round'/></svg>") center / contain no-repeat;
+}
+.btn--text.btn--arrow-left { gap: var(--spacing-none); }   /* 글자와 아이콘 사이 0 — Icon=Right 와 같다 */
 .btn--text-gray { color: var(--color-text-tertiary); }   /* 피그마 Button Variant=Text_underline_gray(2026-12-16): 중요도 한 단계 낮은 텍스트 버튼 — 글자 text/tertiary(탈퇴처럼). .btn--text.btn--underline 과 함께. 비활성은 아래 .btn--text:disabled(text/disabled-subtle) 그대로 */
 /* + 아이콘 버튼 (2026-11-06) — 피그마 Button Ghost · Size=40 · Icon=On: 글자 왼쪽에 Icon/16/ic_plus, 아이콘 ↔ 글자 4. 글자색(currentColor)으로 칠한다 */
 .btn--plus { gap: var(--spacing-xxs); }
@@ -2298,7 +2307,11 @@
  *   다크는 브랜드별 값(brand/muted-dark): 솔라리스 navy/900 · 딥리뉴어블스 navy/500 · 왓핀 blue/100(다크에서도 밝은 카드) */
 .card.card--emphasis, .wf-section--subtle .card.card--emphasis, .wf-section--brand .card.card--emphasis { background: var(--color-bg-brand-muted); border-color: transparent; box-shadow: none; }
 /* 촘촘한 카드 (2026-12-17 디자인팀 · 피그마 Segment/Card Variant=Compact): 정보 줄이 많은 본문(왓핀 마이왓핀)용 — 안쪽 여백 상하좌우 12(spacing/sm). 기본 카드는 20(spacing/md-plus) 그대로.
- *   카드 없이 줄만 쓰는 묶음도 좌우 12 를 띄워 카드 안 글자와 시작점을 맞춘다. 둥글기 · 면 · 테두리는 기본 카드와 같다 */
+ *   카드 없이 줄만 쓰는 묶음도 좌우 12 를 띄워 카드 안 글자와 시작점을 맞춘다. 둥글기 · 면 · 테두리는 기본 카드와 같다
+ *   2026-12-18 디자인팀 (피그마 3. Component › 마이왓핀 줄 UI 케이스 B-7 · B-8 · A-1):
+ *   ① 줄 묶음을 카드에 담을 때(메뉴 줄 · 계약서 · 서류) = 카드 여백 0 · 줄이 상하좌우 12 를 맡는다 · 줄 사이 선 border/default · 맨 아래 줄은 선 없음(카드 테두리가 대신)
+ *   ② 줄의 상태 배지(.badge)는 이름 위 첫 줄 · 배지 ↔ 이름 4(spacing/xxs) — 작은 글 맨 아래에 두지 않는다
+ *   ③ 합계 · 보낼 금액처럼 값만 늘어놓는 묶음 = 카드 없이 줄 꼴(위아래 선 border/default · 줄 높이 56 control/height) */
 .card--compact { padding: var(--spacing-sm); }
 .card--kpi .card__value { font-size: var(--font-size-heading-2); line-height: var(--font-line-height-heading-2); font-weight: var(--font-weight-bold); color: var(--color-text-strong); }
 .card--kpi .card__delta-up { color: var(--color-text-success); }
@@ -2352,6 +2365,8 @@ textarea.input { height: auto; min-height: 180px; padding-block: var(--spacing-m
 .callout--gray { background: var(--color-bg-subtle); }
 /* 제목 = 피그마 Callout Title heading-6/Bold 16/24 (2026-12-04 디자인팀: 코드만 본문 크기 14 였던 것을 피그마에 맞춤 — 버튼 있는 형태에서 버튼 글자 16 보다 제목이 작아 버튼이 커 보였다) */
 .callout__title { font-weight: var(--font-weight-bold); font-size: var(--font-size-heading-6); line-height: var(--font-line-height-heading-6); display: block; margin-bottom: var(--spacing-xxs); }
+/* 2026-12-20 디자인팀: 콜아웃 제목도 두 줄이 되면 줄 길이를 고르게(가이드 글자 줄바꿈 규칙 ② — h1~h6 은 :where 로 이미 balance, 제목이 <strong> 이라 따로) */
+.callout__title { text-wrap: balance; }
 /* 아이콘 없음 (2026-12-04 디자인팀: 콜아웃에 아이콘은 쓰지 않는다 — 12-02 에 넣은 .callout__icon(Icon/36/ic_notice) · 피그마 Show Icon 속성 삭제) */
 /* 본문 안 '라벨 값' 줄 (2026-12-04 디자인팀 · 피그마 Callout 사용 예 — 회원가입 본인인증 완료): 라벨 = Bold · text/brand, 값 = Bold · text/primary.
  *   <p><span class="callout__label">이름</span> <b class="callout__value">김디자</b></p> — 라벨은 브랜드 색으로 눈에 띄게, 값은 굵은 기본 글자색 */
@@ -2361,6 +2376,16 @@ textarea.input { height: auto; min-height: 180px; padding-block: var(--spacing-m
  *   버튼은 Size=S(.btn--xs 32) — Solid(.btn--primary) + Ghost(.btn--secondary). <div class="callout__actions"><a class="btn btn--primary btn--xs">…</a> …</div>
  *   2026-12-15 디자인팀: 콜아웃 버튼 전체 Size=40(.btn--md) → Size=S(.btn--xs — 높이 32 · 좌우 8 · 글자 14 Bold). 피그마 Callout 부품 · 사용 예도 Size=S */
 .callout__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--spacing-xs); margin-top: var(--spacing-sm); }
+/* 부가 설명 (2026-12-18 디자인팀 제안 A안 · 피그마 3. Component › Callout 「제안: 부가 설명(Show Note)」 — 결정 전): 본문 아래 날짜 · 기한 · 다음 할 일을 받쳐 주는 짧은 한두 줄.
+ *   본문 아래 8(spacing/xs) · body-3 13/20 Regular · text/secondary(연한 파랑 바탕 위라 도움말 text/tertiary 보다 한 단계 진하게) · 구분선 없음 · 여러 줄이면 사이 4.
+ *   <p class="callout__note">만기 반환 예정일 12월 24일</p> — 버튼 줄(.callout__actions)은 그 아래 12 */
+.callout__note { margin: var(--spacing-xs) 0 0; font-size: var(--font-size-body-3); line-height: var(--font-line-height-body-3); color: var(--color-text-secondary); word-break: keep-all; }
+.callout__note + .callout__note { margin-top: var(--spacing-xxs); }
+/* 2026-12-18 디자인팀: 장문 콜아웃 = 본문 왼쪽 정렬(.callout--left · 피그마 Callout Align=Left — 기본 Align=Center). 기준 — 본문이 세 문장 이상이거나 목록(ul · ol)이 있을 때. 가운데 정렬로 긴 글을 읽으면 줄 시작이 매번 바뀌어 읽기 어렵다.
+ *   본문 · 부가 설명(.callout__note) · 목록은 왼쪽, 제목(.callout__title)과 버튼 줄(.callout__actions)은 가운데 그대로. 짧은 안내(한두 문장)는 기본(가운데)
+ *   <div class="callout callout--info callout--left"><div><strong class="callout__title">주민등록번호를 받는 까닭</strong>소득세법에 따라 … 지웁니다.</div></div> */
+.callout--left > div { flex: 1; min-width: 0; text-align: left; word-break: keep-all; }
+.callout--left .callout__title { text-align: center; }
 
 /* ---------- 표 (피그마 3. Component › Table · Table/Cell) (2026-12-01) ----------
  *   .table-wrap > .table. 바깥 테두리 · 칸 선 1px · radius/card. 칸 글은 한 줄(피그마 칸처럼) — 넘치면 .table-wrap 안에서 가로 스크롤.
@@ -2401,6 +2426,21 @@ textarea.input { height: auto; min-height: 180px; padding-block: var(--spacing-m
 .table tr.is-disabled > * { color: var(--color-text-disabled); }
 .table__action { display: inline-flex; align-items: center; gap: var(--spacing-xs); }
 .table .num { font-variant-numeric: tabular-nums; }
+
+/* ---------- 정보 줄 (피그마 3. Component › List/Info Row) (2026-12-20) ----------
+ *   카드 안 「이름표 — 값」 한 줄(가입일 · 출자금 · 계약 시작일 …). .info-row > .info-row__label + .info-row__value (+ .info-row__sub — 값 아래 작은 글).
+ *   이름표 = body-2/Medium · text/secondary (Table/Cell Label 과 같은 크기) · 값 = body-1/Bold · text/strong · 오른쪽 끝.
+ *   줄 최소 높이 control/height(56) · 안쪽 여백 spacing/sm(12) · 줄 사이 선 border/default.
+ *   값 없음 .info-row__value--none = body-2/Regular · text/tertiary. 금액 강조 .info-row__value--money = heading-5/Bold.
+ *   누르면 다른 화면으로 가는 이동 메뉴 줄(설정 등)에는 쓰지 않는다. 왓핀 사이트 = .wf-info-rows (shell.css)
+ *   전: 따로 없음 — 이름표와 값이 같은 16 Bold 라 구분되지 않았다 */
+.info-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--spacing-xxs) var(--spacing-sm); min-height: var(--control-height); box-sizing: border-box; padding: var(--spacing-sm); }
+.info-row + .info-row { border-top: 1px solid var(--color-border-default); }
+.info-row__label { flex: none; font-size: var(--font-size-body-2); line-height: var(--font-line-height-body-2); font-weight: var(--font-weight-medium); color: var(--color-text-secondary); }
+.info-row__value { margin-left: auto; text-align: right; word-break: keep-all; font-size: var(--font-size-body-1); line-height: var(--font-line-height-body-1); font-weight: var(--font-weight-bold); color: var(--color-text-strong); }
+.info-row__value--none { font-size: var(--font-size-body-2); line-height: var(--font-line-height-body-2); font-weight: var(--font-weight-regular); color: var(--color-text-tertiary); }
+.info-row__value--money { font-size: var(--font-size-heading-5); line-height: var(--font-line-height-heading-5); }
+.info-row__sub { flex-basis: 100%; font-size: var(--font-size-body-3); line-height: var(--font-line-height-body-3); color: var(--color-text-tertiary); }
 
 /* ---------- 배지 · 칩 ---------- */
 .badge { display: inline-flex; align-items: center; padding: var(--spacing-xxs) var(--spacing-xs); border-radius: var(--radius-pill); font-size: var(--font-size-caption-1); line-height: var(--font-line-height-caption-1); font-weight: var(--font-weight-regular); }   /* 피그마 Segment/25/Badge: 위아래 4 · 좌우 8 · caption-1 Regular 12/18 → 높이 26 (2026-12-15 디자인팀 — 전: 높이 25 고정 · 줄 높이 1 · Bold) */
@@ -2621,7 +2661,7 @@ textarea.input { height: auto; min-height: 180px; padding-block: var(--spacing-m
   background-repeat: no-repeat; background-position: center; background-size: 16px 16px;
 }
 .pagination__arrow--prev { transform: rotate(180deg); }
-.pagination__arrow:disabled { opacity: .35; cursor: not-allowed; }
+.pagination__arrow:disabled, .pagination__arrow[aria-disabled="true"] { opacity: .35; cursor: not-allowed; }   /* 2026-12-17: 링크형(span) 비활성 화살표도 흐리게 — 한 쪽뿐인 공시 · 공지 목록 */
 
 /* ---------- 아코디언 (피그마 3 Component › Accordion, State=Closed/Open) — 2026-10-18 ----------
    <details class="accordion"><summary>제목</summary><div class="accordion__body">본문</div></details>
@@ -6545,6 +6585,11 @@ design/design-system 에서 아래 4개를 이 프로젝트에 복사해서 연�
         <div class="callout callout--error"><div>본인인증을 마치지 않았어요.<br>다시 시도해 주세요.</div></div>
         <div class="callout callout--info"><div><span class="callout__title">본인인증이 끝났어요</span><span class="callout__label">이름</span> <b class="callout__value">김디자</b><br><span class="callout__label">휴대폰 번호</span> <b class="callout__value">010-9876-5432</b><br>만 19세 이상인 것은 본인인증으로 확인했어요.</div></div>
         <div class="callout callout--info"><div><span class="callout__title">다음 단계는 조합원 가입이에요</span>정관 확인, 가입신청서 서명, 계좌 인증을 마치고 출자금을 입금하면, 담당자의 가입 승인을 거쳐 조합원이 돼요. 상품 가입은 조합원이 된 뒤에 할 수 있어요.<div class="callout__actions"><a class="btn btn--primary btn--xs" href="#callout">상품 둘러보기</a><a class="btn btn--secondary btn--xs" href="#callout">조합원 가입하기</a></div></div></div>
+      </div>
+      <p class="text-body-2 g-muted g-note">장문 — 본문이 세 문장 이상이거나 목록이 있으면 본문 왼쪽 정렬(.callout--left · 2026-12-18 디자인팀). 제목 · 버튼은 가운데 그대로, 짧은 안내(한두 문장)는 기본(가운데)</p>
+      <div class="g-grid-2" id="callout-left">
+        <div class="callout callout--info"><div><span class="callout__title">기본 — 가운데</span>소득세법에 따라 정산금에서 세금을 떼고(원천징수) 신고하기 위해 받습니다. 법령에 근거해 받으므로 따로 동의를 받지 않습니다. 보관 기간은 조합 개인정보처리방침을 따릅니다. 청약을 철회하거나 입금되지 않아 계약이 끝나면 지웁니다.</div></div>
+        <div class="callout callout--info callout--left"><div><span class="callout__title">장문 — 본문 왼쪽(.callout--left)</span>소득세법에 따라 정산금에서 세금을 떼고(원천징수) 신고하기 위해 받습니다. 법령에 근거해 받으므로 따로 동의를 받지 않습니다. 보관 기간은 조합 개인정보처리방침을 따릅니다. 청약을 철회하거나 입금되지 않아 계약이 끝나면 지웁니다.</div></div>
       </div>
     </section>
 
