@@ -1636,7 +1636,7 @@
             "text": "<strong>파일은 모두 design-system 폴더에서 가져다 씁니다.</strong>\n홈페이지 폴더에서 Claude 를 열고\n아래 회색 칸 문장을 붙여 넣습니다.\n'프로덕트:' 뒤 한 단어만 바꿉니다.\n(deeprenewables · solarlease · wattfin)",
             "copy": "프로덕트: solarlease\ndesign/design-system 에서 아래 4개를 이 프로젝트에 복사해서 연결해줘.\n- dist/〈위 프로덕트〉.css\n- layout.css\n- components.css\n- motion.css\n색·글자·간격은 var(--…) 토큰만 쓰고,\n부품은 components.css 클래스(.btn--primary 같은)로 맞춰 디자인을 적용해줘.\n4개 파일은 고치지 말고 그대로 둬.",
             "items": [
-              "<strong>준비 (처음 한 번)</strong>\nGitHub deepsuna/design 을 내려받아\n홈페이지 폴더와 같은 폴더 안에 나란히 둡니다.\n홈페이지 폴더 안에 넣지 않습니다.<span class=\"g-apply__tree\">작업 폴더 (예: github)\n├─ design          ← 가이드 (내려받은 것)\n│   └─ design-system\n└─ solarlease      ← 홈페이지</span>",
+              "<strong>준비 (처음 한 번)</strong>\nGitHub DeepRenewables/DesignGuide 를 내려받아\n폴더 이름을 design 으로 바꾸고\n홈페이지 폴더와 같은 폴더 안에 나란히 둡니다.\n홈페이지 폴더 안에 넣지 않습니다.<span class=\"g-apply__tree\">작업 폴더 (예: github)\n├─ design          ← 가이드 (내려받은 것)\n│   └─ design-system\n└─ solarlease      ← 홈페이지</span>",
               "<strong>필수 — CSS 4개</strong>\ndist/〈내 프로덕트〉.css (하나만)\nlayout.css\ncomponents.css\nmotion.css",
               "<strong>선택 — 아이콘 · 로고 · 이미지</strong>\n처음에는 건너뛰어도 됩니다.\n필요할 때 이 갤러리의 '아이콘 · 로고' 탭에서\n그림을 보고 고른 뒤, 이름을 Claude 에게 알려 줍니다.<span class=\"g-apply__tree\">ic_check_c_on_20 아이콘 가져와줘</span>",
               "<strong>가져가지 않음</strong>\n다른 프로덕트 CSS · .sns.css\ntokens.json · guide.json · build.mjs"

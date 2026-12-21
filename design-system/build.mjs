@@ -41,11 +41,11 @@ const guide = JSON.parse(readFileSync(join(root, 'guide.json'), 'utf8'));
       '이 파일은 피그마에서 내보낸 것입니다. 값을 손으로 고치지 않습니다. $version 으로 어느 날짜의 가이드인지 확인합니다.',
     ],
     '함께 쓰는 것': {
-      '갤러리(눈으로 확인)': 'https://deepsuna.github.io/design/gallery/',
-      '최신 tokens.json': 'https://deepsuna.github.io/design/design-system/tokens.json',
-      '아이콘 · 로고 SVG': 'https://github.com/deepsuna/design/tree/main/design-system/icons',
-      '이미지': 'https://github.com/deepsuna/design/tree/main/design-system/images',
-      '홈페이지용 CSS(프로덕트별 값 + 부품)': 'https://github.com/deepsuna/design/tree/main/design-system',
+      '갤러리(눈으로 확인)': 'https://deeprenewables.github.io/DesignGuide/gallery/',
+      '최신 tokens.json': 'https://deeprenewables.github.io/DesignGuide/design-system/tokens.json',
+      '아이콘 · 로고 SVG': 'https://github.com/DeepRenewables/DesignGuide/tree/main/design-system/icons',
+      '이미지': 'https://github.com/DeepRenewables/DesignGuide/tree/main/design-system/images',
+      '홈페이지용 CSS(프로덕트별 값 + 부품)': 'https://github.com/DeepRenewables/DesignGuide/tree/main/design-system',
     },
   };
   const components = {
