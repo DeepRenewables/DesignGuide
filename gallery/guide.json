@@ -1610,6 +1610,34 @@
       "products": ["solarlease"],
       "formats": ["common"],
       "text": "솔라리스협동조합 로고를 새 로고로 바꿈 — 솔라리스 로고 v1.4.0 기준, 「솔라리스협동조합」을 띄어쓰기 없이 붙여 씀(전: 「솔라리스 협동조합」). 컬러 · 흰색 2종, 높이 50 그대로 · 가로 426.54 → 409.45. 피그마 2. Element › Icon_Logo › Icon/50/ic_solaleaseCooplogo, 갤러리 아이콘 · 로고도 새 파일로"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "추가",
+      "products": ["common"],
+      "formats": ["common"],
+      "text": "120px 3D 아이콘 12종(소재 고유색 1종씩) — 계절 날씨 weather_spring(해 · 구름 · 꽃잎) · weather_summer(비구름) · weather_autumn(구름 · 바람 · 낙엽) · weather_winter(눈구름), fallenleaf(낙엽) · maple(단풍) · snowflake(눈결정) · flower(꽃) · xmastree(크리스마스트리) · santa(산타) · snowman(눈사람) · gift(선물상자). 다른 3D 아이콘과 달리 정면에 가까운 각도(좌로 15° · 위에서 10°)에 더 통통한 두께. 아이콘 407종"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "추가",
+      "products": ["common"],
+      "formats": ["homepage"],
+      "text": "가장 큰 버튼(높이 72) 추가: 좌우 24 · 글자 24 Bold(줄 높이 34). 랜딩 첫 화면 · 맨 아래 가입 구역처럼 화면에서 제일 중요한 버튼 하나에만 씀. 화살표를 붙이면 24 크기 화살표 · 글자와 4 띄움. 피그마 3. Component › Button 의 Size=72(Solid · Ghost · Ghost_gray · Tonal)"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "추가",
+      "products": ["common"],
+      "formats": ["common"],
+      "text": "16px 아이콘 13개 · 24px 아이콘 1개 추가: 굵은 오른쪽 화살표 · 왼쪽 화살표(파랑 · 흰색 · 회색 · 남색), 하위 항목 표시 ㄴ자 선(같은 4색 + 연회색), 설정 톱니바퀴 24 회색. 화살표 2종은 12-18 부터 텍스트 버튼에 쓰던 모양 — 이제 갤러리에서 파일로 받을 수 있음. 아이콘 421종"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "추가",
+      "products": ["deeprenewables"],
+      "formats": ["homepage"],
+      "text": "딥리뉴어블스 보도자료 대체 이미지 추가: 사진이 없는 보도자료 카드 · 본문 위에 넣는 1280×720 그림. 연회색 바탕 가운데 흐린 회색 딥리뉴어블스 로고 — 솔라리스 · 왓핀 대체 이미지와 같은 방식. 피그마 2. Element › Image"
     }
   ],
   "apply": {

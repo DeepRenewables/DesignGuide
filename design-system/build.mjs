@@ -703,9 +703,12 @@ ${SPEC_TYPE.map(([k, a, b, c, d]) => `            <tr><td>${k}</td><td>${a}</td>
     </section>
 
     <section class="g-section">
-      <h2 class="text-heading-4">1. 버튼</h2><p class="text-body-2 g-muted g-note">.btn + 변형(--primary --secondary --point --ghost --ghost-gray --text) + 크기(--sm --lg --block)</p>
+      <h2 class="text-heading-4">1. 버튼</h2><p class="text-body-2 g-muted g-note">.btn + 변형(--primary --secondary --point --ghost --ghost-gray --text) + 크기(--sm --md --lg --xl --block)</p>
       <div class="g-row">
         <button class="btn btn--point btn--lg">랜딩 주 CTA</button><button class="btn btn--secondary btn--lg">랜딩 보조</button><button class="btn btn--primary">화면 주 행동</button><button class="btn btn--secondary">보조 행동</button><button class="btn btn--primary btn--sm">상단 메뉴</button><button class="btn btn--ghost">조용한 행동</button><button class="btn btn--ghost-gray">회색 고스트</button><button class="btn btn--text">텍스트 버튼 →</button><button class="btn btn--primary" disabled>비활성</button>
+      </div>
+      <div class="g-row">
+        <button class="btn btn--primary btn--xl">가장 큰 버튼 (72)</button><button class="btn btn--primary btn--xl btn--arrow">시작하기</button><button class="btn btn--tonal btn--xl">Tonal 72</button>
       </div>
       <button class="btn btn--primary btn--block">거래 · 폼 주 행동 (block)</button>
     </section>

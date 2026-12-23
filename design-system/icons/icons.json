@@ -13,7 +13,7 @@
     {
       "size": 16,
       "label": "16px 마이크로 아이콘",
-      "count": 35
+      "count": 48
     },
     {
       "size": 20,
@@ -23,7 +23,7 @@
     {
       "size": 24,
       "label": "24px UI 아이콘",
-      "count": 32
+      "count": 33
     },
     {
       "size": 32,
@@ -63,7 +63,7 @@
     {
       "size": 120,
       "label": "120px 아이콘",
-      "count": 197
+      "count": 209
     }
   ],
   "icons": [
@@ -545,6 +545,188 @@
       "width": 16,
       "height": 16,
       "file": "16/ic_arrow_g_right_16.svg"
+    },
+    {
+      "id": "4508:3",
+      "size": 16,
+      "name": "ic_arrow_right_bold_c",
+      "figma": "Icon/16/ic_arrow_right_bold · 컬러=c",
+      "set": "Icon/16/ic_arrow_right_bold",
+      "variant": {
+        "크기": "16",
+        "컬러": "c"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_arrow_right_bold_c_16.svg"
+    },
+    {
+      "id": "4508:7",
+      "size": 16,
+      "name": "ic_arrow_right_bold_w",
+      "figma": "Icon/16/ic_arrow_right_bold · 컬러=w",
+      "set": "Icon/16/ic_arrow_right_bold",
+      "variant": {
+        "크기": "16",
+        "컬러": "w"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_arrow_right_bold_w_16.svg"
+    },
+    {
+      "id": "4508:11",
+      "size": 16,
+      "name": "ic_arrow_right_bold_g",
+      "figma": "Icon/16/ic_arrow_right_bold · 컬러=g",
+      "set": "Icon/16/ic_arrow_right_bold",
+      "variant": {
+        "크기": "16",
+        "컬러": "g"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_arrow_right_bold_g_16.svg"
+    },
+    {
+      "id": "4508:15",
+      "size": 16,
+      "name": "ic_arrow_right_bold_navy",
+      "figma": "Icon/16/ic_arrow_right_bold · 컬러=navy",
+      "set": "Icon/16/ic_arrow_right_bold",
+      "variant": {
+        "크기": "16",
+        "컬러": "navy"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_arrow_right_bold_navy_16.svg"
+    },
+    {
+      "id": "4519:3306",
+      "size": 16,
+      "name": "ic_arrow_left_c",
+      "figma": "Icon/16/ic_arrow_left · 컬러=c",
+      "set": "Icon/16/ic_arrow_left",
+      "variant": {
+        "크기": "16",
+        "컬러": "c"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_arrow_left_c_16.svg"
+    },
+    {
+      "id": "4519:3310",
+      "size": 16,
+      "name": "ic_arrow_left_w",
+      "figma": "Icon/16/ic_arrow_left · 컬러=w",
+      "set": "Icon/16/ic_arrow_left",
+      "variant": {
+        "크기": "16",
+        "컬러": "w"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_arrow_left_w_16.svg"
+    },
+    {
+      "id": "4519:3314",
+      "size": 16,
+      "name": "ic_arrow_left_g",
+      "figma": "Icon/16/ic_arrow_left · 컬러=g",
+      "set": "Icon/16/ic_arrow_left",
+      "variant": {
+        "크기": "16",
+        "컬러": "g"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_arrow_left_g_16.svg"
+    },
+    {
+      "id": "4519:3318",
+      "size": 16,
+      "name": "ic_arrow_left_navy",
+      "figma": "Icon/16/ic_arrow_left · 컬러=navy",
+      "set": "Icon/16/ic_arrow_left",
+      "variant": {
+        "크기": "16",
+        "컬러": "navy"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_arrow_left_navy_16.svg"
+    },
+    {
+      "id": "4544:3",
+      "size": 16,
+      "name": "ic_sub_c",
+      "figma": "Icon/16/ic_sub · 컬러=c",
+      "set": "Icon/16/ic_sub",
+      "variant": {
+        "크기": "16",
+        "컬러": "c"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_sub_c_16.svg"
+    },
+    {
+      "id": "4544:7",
+      "size": 16,
+      "name": "ic_sub_w",
+      "figma": "Icon/16/ic_sub · 컬러=w",
+      "set": "Icon/16/ic_sub",
+      "variant": {
+        "크기": "16",
+        "컬러": "w"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_sub_w_16.svg"
+    },
+    {
+      "id": "4544:11",
+      "size": 16,
+      "name": "ic_sub_g",
+      "figma": "Icon/16/ic_sub · 컬러=g",
+      "set": "Icon/16/ic_sub",
+      "variant": {
+        "크기": "16",
+        "컬러": "g"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_sub_g_16.svg"
+    },
+    {
+      "id": "4544:15",
+      "size": 16,
+      "name": "ic_sub_navy",
+      "figma": "Icon/16/ic_sub · 컬러=navy",
+      "set": "Icon/16/ic_sub",
+      "variant": {
+        "크기": "16",
+        "컬러": "navy"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_sub_navy_16.svg"
+    },
+    {
+      "id": "4546:2",
+      "size": 16,
+      "name": "ic_sub_lightgray",
+      "figma": "Icon/16/ic_sub · 컬러=lightgray",
+      "set": "Icon/16/ic_sub",
+      "variant": {
+        "크기": "16",
+        "컬러": "lightgray"
+      },
+      "width": 16,
+      "height": 16,
+      "file": "16/ic_sub_lightgray_16.svg"
     },
     {
       "id": "84:21244",
@@ -1289,6 +1471,20 @@
       "width": 24,
       "height": 24,
       "file": "24/ic_bell_g_on_24.svg"
+    },
+    {
+      "id": "4407:5",
+      "size": 24,
+      "name": "ic_setting_g",
+      "figma": "Icon/24/ic_setting · 컬러=g",
+      "set": "Icon/24/ic_setting",
+      "variant": {
+        "크기": "24",
+        "컬러": "g"
+      },
+      "width": 24,
+      "height": 24,
+      "file": "24/ic_setting_g_24.svg"
     },
     {
       "id": "231:17081",
@@ -5567,6 +5763,174 @@
       "width": 120,
       "height": 120,
       "file": "120/suncloud_120.svg"
+    },
+    {
+      "id": "4601:88",
+      "size": 120,
+      "name": "weather_spring",
+      "figma": "Icon · 속성 1=120, 속성 2=weather_spring",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "weather_spring"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/weather_spring_120.svg"
+    },
+    {
+      "id": "4601:141",
+      "size": 120,
+      "name": "weather_summer",
+      "figma": "Icon · 속성 1=120, 속성 2=weather_summer",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "weather_summer"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/weather_summer_120.svg"
+    },
+    {
+      "id": "4601:188",
+      "size": 120,
+      "name": "weather_autumn",
+      "figma": "Icon · 속성 1=120, 속성 2=weather_autumn",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "weather_autumn"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/weather_autumn_120.svg"
+    },
+    {
+      "id": "4602:48",
+      "size": 120,
+      "name": "weather_winter",
+      "figma": "Icon · 속성 1=120, 속성 2=weather_winter",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "weather_winter"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/weather_winter_120.svg"
+    },
+    {
+      "id": "4602:84",
+      "size": 120,
+      "name": "fallenleaf",
+      "figma": "Icon · 속성 1=120, 속성 2=fallenleaf",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "fallenleaf"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/fallenleaf_120.svg"
+    },
+    {
+      "id": "4602:116",
+      "size": 120,
+      "name": "maple",
+      "figma": "Icon · 속성 1=120, 속성 2=maple",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "maple"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/maple_120.svg"
+    },
+    {
+      "id": "4603:18",
+      "size": 120,
+      "name": "snowflake",
+      "figma": "Icon · 속성 1=120, 속성 2=snowflake",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "snowflake"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/snowflake_120.svg"
+    },
+    {
+      "id": "4603:67",
+      "size": 120,
+      "name": "flower",
+      "figma": "Icon · 속성 1=120, 속성 2=flower",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "flower"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/flower_120.svg"
+    },
+    {
+      "id": "4603:177",
+      "size": 120,
+      "name": "xmastree",
+      "figma": "Icon · 속성 1=120, 속성 2=xmastree",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "xmastree"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/xmastree_120.svg"
+    },
+    {
+      "id": "4603:272",
+      "size": 120,
+      "name": "santa",
+      "figma": "Icon · 속성 1=120, 속성 2=santa",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "santa"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/santa_120.svg"
+    },
+    {
+      "id": "4603:367",
+      "size": 120,
+      "name": "snowman",
+      "figma": "Icon · 속성 1=120, 속성 2=snowman",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "snowman"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/snowman_120.svg"
+    },
+    {
+      "id": "4604:60",
+      "size": 120,
+      "name": "gift",
+      "figma": "Icon · 속성 1=120, 속성 2=gift",
+      "set": "Icon",
+      "variant": {
+        "속성 1": "120",
+        "속성 2": "gift"
+      },
+      "width": 120,
+      "height": 120,
+      "file": "120/gift_120.svg"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "page": "2. Element",
     "pageId": "399:83",
     "node": "4006:9",
-    "exported": "2026-11-27"
+    "exported": "2026-12-23"
   },
   "namingRule": "네이밍 : Image/프로덕트/img_쓰임_고유명사 — 비트맵(PNG). 내보내기 1x · 2x",
   "groups": [
@@ -14,6 +14,11 @@
       "product": "solarlease",
       "label": "솔라리스 이미지",
       "count": 2
+    },
+    {
+      "product": "deeprenewables",
+      "label": "딥리뉴어블스 이미지",
+      "count": 1
     },
     {
       "product": "wattfin",
@@ -47,6 +52,19 @@
       "file2x": "img_press_noimage_solarlease@2x.png",
       "use": "솔라리스 보도자료 썸네일 · 사진이 없을 때(보도자료 목록 카드 · 본문 위)",
       "note": "16:9 · 바탕 color/bg/subtle(#F5F5F5) · 가운데에 솔라리스 로고 하나를 흐린 회색으로(2. Element 로고 부품 · 영문 white 변형, 채움 color/text/disabled #BBBBBB · 모양 그대로, 크기는 로고 부품 기본 크기 × 1.25). 피그마에는 그림(PNG 2560×1440)으로 1280×720 칸에 들어 있고, 1x · 2x 파일은 그 레이어를 그대로 내보낸 것. 2026-12-09 · 로고 388.7×62.5"
+    },
+    {
+      "id": "4218:73",
+      "name": "img_press_noimage_deeprenewables",
+      "figma": "Image/Deeprenewables/img_press_noimage_deeprenewables",
+      "product": "deeprenewables",
+      "group": "딥리뉴어블스 이미지",
+      "width": 1280,
+      "height": 720,
+      "file": "img_press_noimage_deeprenewables.png",
+      "file2x": "img_press_noimage_deeprenewables@2x.png",
+      "use": "딥리뉴어블스 보도자료 썸네일 · 사진이 없을 때(보도자료 목록 카드 · 본문 위)",
+      "note": "16:9 · 바탕 color/bg/subtle(#F5F5F5) · 가운데에 딥리뉴어블스 로고 하나를 흐린 회색(#BBBBBB)으로 — 솔라리스 · 왓핀 대체 이미지와 같은 방식. 피그마에는 그림(PNG 2560×1440)으로 1280×720 칸에 들어 있고, 1x · 2x 파일은 그 레이어를 그대로 내보낸 것. 2026-12-23 내보냄 · 로고 약 482×86"
     },
     {
       "id": "4218:81",
