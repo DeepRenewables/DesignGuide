@@ -6623,7 +6623,7 @@ design/design-system 에서 아래 4개를 이 프로젝트에 복사해서 연�
         <tr><th>로고 크기는 K(스케일)로</th><td>피그마에서 로고 인스턴스 크기는 <b>K(스케일 도구)</b> 로만 바꿉니다. 모서리를 끌어 줄인 뒤 형태(국문 · 영문 · 심볼)를 바꾸면 높이는 그대로, 너비만 원래대로 돌아가 로고가 찌그러집니다. K 로 줄이면 형태 · 컬러를 바꿔도 같은 높이로 유지됩니다.</td></tr>
         <tr><th>포맷</th><td>웹 CSS 는 <b>홈페이지 포맷만</b> 뽑습니다. PPT/구글슬라이드 · SNS광고는 지금 피그마 Format 변수 값만 있고(<code>tokens.json</code> 의 <code>format</code> 아래 <code>PPT</code> / <code>SNS</code>), 갤러리 해당 탭에서 홈페이지와 다른 값을 비교해 볼 수 있습니다. 화면 요소는 준비중입니다.</td></tr>
         <tr><th>다크 모드</th><td><code>&lt;html data-theme="dark"&gt;</code> 로 전환하고 속성이 없으면 OS 설정을 따릅니다. 기본은 라이트. 왓핀은 다크에서도 카드가 흰색이므로 카드 안 글자는 <code>text/on-card</code> 계열 토큰을 씁니다.</td></tr>
-        <tr><th>피그마 쪽 남은 정리</th><td>3 Component 일부가 옛 라이브러리(원격) 변수에 묶여 있습니다(버튼류 15곳 Radioius-8, 입력창 1곳 space/4, 텍스트 2곳 color/text/primary — 페이지네이션은 2026-12-10 로컬 radius/xs 로 다시 묶음). 값은 같아 보여도 라이브러리가 바뀌면 끊기므로 로컬 변수로 다시 묶어야 합니다.</td></tr>
+        <tr><th>피그마 부품은 이 파일 값에만 묶기</th><td>3 Component 부품의 색 · 크기 · 간격 · 그림자는 이 파일의 변수 · 스타일에만 묶습니다. 다른 라이브러리 값에 묶으면 값이 같아 보여도 그 라이브러리가 바뀔 때 끊깁니다. 2026-12-23 확인: 옛 라이브러리에 묶인 곳 0곳(전에 남아 있던 버튼류 15곳 · 입력창 1곳 · 텍스트 2곳은 정리됨, 입력창 CTA 그림자 shadow/sm 1곳은 이날 이 파일 스타일로 다시 묶음).</td></tr>
         <tr><th>이 갤러리 파일</th><td>외부 파일 없이 혼자 동작하지만 Pretendard 폰트는 CDN 에서 받습니다. 인터넷이 없으면 대체 글꼴로 보입니다. 전환할 때마다 주소가 바뀌므로 주소를 복사해 그대로 공유할 수 있습니다: <code>?brand=solarlease&amp;theme=dark&amp;format=ppt&amp;view=status</code> (view 는 guide · status · history).</td></tr>
         <tr><th>홈페이지 적용</th><td>위 '사용 가이드' 3단계를 따릅니다. 홈페이지가 쓰는 것은 <code>tokens.json</code> 이 아니라 그것으로 만든 <code>dist/*.css</code> + <code>layout.css</code> · <code>components.css</code> · <code>motion.css</code> 입니다.</td></tr>
       </table></div>
