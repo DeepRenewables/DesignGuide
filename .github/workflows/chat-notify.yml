@@ -1,0 +1,116 @@
+name: 구글 챗 알림
+
+# 디자인 가이드가 바뀌면 구글 챗 스페이스에 한 줄 알린다.
+#   ① PR 이 열리거나 · 검토 준비가 되거나 · 합쳐지거나 · 닫힐 때
+#   ② main 에 PR 없이 바로 올렸을 때 (PR 로 합쳐진 올림은 ①의 「합쳐짐」이 알리므로 건너뛴다)
+# - 웹훅 주소는 저장소 secret `GCHAT_WEBHOOK_URL` 에만 둔다. 비어 있거나 구글 챗 주소가 아니면 아무것도 보내지 않고 끝난다.
+# - pull_request 로 돈다(pull_request_target 아님) — 같은 저장소의 PR 만 secret 을 받는다(포크 PR 은 secret 이 비어 건너뜀).
+#   PR 코드는 받지(checkout) 않는다. 제목 · 가지 이름 · 커밋 글은 env 나 이벤트 파일에서 읽어 jq 로 JSON 을 만든다(스크립트 주입 방지).
+# - 같은 PR 의 알림은 threadKey(designguide-pr-<번호>)로 한 스레드에 모인다.
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review, closed]
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  pr:
+    name: PR 알림
+    # 초안(draft) PR 은 열릴 때 알리지 않고, 검토 준비(ready_for_review)가 될 때 알린다
+    if: github.event_name == 'pull_request' && (github.event.action != 'opened' || github.event.pull_request.draft == false)
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: 구글 챗으로 보내기
+        env:
+          WEBHOOK: ${{ secrets.GCHAT_WEBHOOK_URL }}
+          REPO_NAME: ${{ github.event.repository.name }}
+          ACTION: ${{ github.event.action }}
+          MERGED: ${{ github.event.pull_request.merged }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          TITLE: ${{ github.event.pull_request.title }}
+          URL: ${{ github.event.pull_request.html_url }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          MERGED_BY: ${{ github.event.pull_request.merged_by.login }}
+          BASE: ${{ github.event.pull_request.base.ref }}
+          HEAD: ${{ github.event.pull_request.head.ref }}
+        run: |
+          if [ -z "$WEBHOOK" ]; then
+            echo "GCHAT_WEBHOOK_URL 이 없어 알림을 건너뜁니다."
+            exit 0
+          fi
+          case "$WEBHOOK" in
+            https://chat.googleapis.com/*) ;;
+            *) echo "GCHAT_WEBHOOK_URL 이 구글 챗 주소가 아니라 건너뜁니다."; exit 0 ;;
+          esac
+
+          case "$ACTION" in
+            opened)           LABEL="🆕 PR 열림";        WHO="$AUTHOR" ;;
+            reopened)         LABEL="🔁 PR 다시 열림";   WHO="$AUTHOR" ;;
+            ready_for_review) LABEL="👀 검토 준비됨";    WHO="$AUTHOR" ;;
+            closed)
+              if [ "$MERGED" = "true" ]; then LABEL="✅ 합쳐짐"; WHO="${MERGED_BY:-$AUTHOR}"
+              else LABEL="🚫 닫힘(합치지 않음)"; WHO="$AUTHOR"; fi ;;
+            *) exit 0 ;;
+          esac
+
+          BODY=$(jq -n \
+            --arg repo "$REPO_NAME" --arg label "$LABEL" --arg num "$NUMBER" --arg title "$TITLE" --arg url "$URL" \
+            --arg who "$WHO" --arg base "$BASE" --arg head "$HEAD" \
+            '{text: ("[\($repo)] *\($label)* · <\($url)|#\($num)>  \($title | gsub("[<>|]"; " "))\n`\($base)` ← `\($head)` · \($who)")}')
+
+          curl -sS --fail-with-body --max-time 20 -o /dev/null \
+            -H 'Content-Type: application/json; charset=UTF-8' \
+            -X POST --data "$BODY" \
+            "${WEBHOOK}&threadKey=designguide-pr-${NUMBER}&messageReplyOption=REPLY_MESSAGE_FALLBACK_TO_NEW_THREAD"
+
+  push:
+    name: main 바로 올림 알림
+    if: github.event_name == 'push' && github.event.deleted == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      pull-requests: read   # 이 올림이 PR 로 합쳐진 것인지 물어볼 때만 쓴다
+    steps:
+      - name: 구글 챗으로 보내기
+        env:
+          WEBHOOK: ${{ secrets.GCHAT_WEBHOOK_URL }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+        run: |
+          if [ -z "$WEBHOOK" ]; then
+            echo "GCHAT_WEBHOOK_URL 이 없어 알림을 건너뜁니다."
+            exit 0
+          fi
+          case "$WEBHOOK" in
+            https://chat.googleapis.com/*) ;;
+            *) echo "GCHAT_WEBHOOK_URL 이 구글 챗 주소가 아니라 건너뜁니다."; exit 0 ;;
+          esac
+
+          # PR 로 합쳐진 올림이면 PR 알림(「합쳐짐」)이 따로 가므로 건너뛴다.
+          #   ① 이 커밋에 붙은 합쳐진 PR 이 있는가 ② (물어보지 못했을 때) 맨 위 커밋 글이 합치기 커밋 꼴인가
+          MERGED_PRS=$(gh api "repos/${REPO}/commits/${SHA}/pulls" --jq '[.[] | select(.merged_at != null)] | length' 2>/dev/null || echo 0)
+          HEAD_LINE=$(jq -r '(.head_commit.message // "") | split("\n")[0]' "$GITHUB_EVENT_PATH")
+          if [ "${MERGED_PRS:-0}" -gt 0 ] || printf '%s' "$HEAD_LINE" | grep -Eq '^Merge pull request #[0-9]+|\(#[0-9]+\)$'; then
+            echo "PR 로 합쳐진 올림이라 건너뜁니다(PR 알림이 따로 갑니다)."
+            exit 0
+          fi
+
+          # 커밋 제목은 다섯 줄까지. 강제로 덮어쓴 올림(force push)은 따로 표시한다
+          BODY=$(jq '
+            (.commits // []) as $c
+            | ($c | length) as $n
+            | (if .forced then "⚠️ main 을 강제로 덮어씀" else "📌 main 에 바로 올림" end) as $label
+            | {text: (
+                "[\(.repository.name)] *\($label)* · <\(.compare)|커밋 \($n)개> · \(.pusher.name // .sender.login)"
+                + ($c[0:5] | map("\n• " + (.message | split("\n")[0] | gsub("[<>|]"; " "))) | join(""))
+                + (if $n > 5 then "\n… 외 \($n - 5)개" else "" end)
+              )}' "$GITHUB_EVENT_PATH")
+
+          curl -sS --fail-with-body --max-time 20 -o /dev/null \
+            -H 'Content-Type: application/json; charset=UTF-8' \
+            -X POST --data "$BODY" \
+            "$WEBHOOK"
