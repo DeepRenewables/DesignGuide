@@ -703,9 +703,12 @@ ${SPEC_TYPE.map(([k, a, b, c, d]) => `            <tr><td>${k}</td><td>${a}</td>
     </section>
 
     <section class="g-section">
-      <h2 class="text-heading-4">1. 버튼</h2><p class="text-body-2 g-muted g-note">.btn + 변형(--primary --secondary --point --ghost --ghost-gray --text) + 크기(--sm --lg --block)</p>
+      <h2 class="text-heading-4">1. 버튼</h2><p class="text-body-2 g-muted g-note">.btn + 변형(--primary --secondary --point --ghost --ghost-gray --text) + 크기(--sm --md --lg --xl --block)</p>
       <div class="g-row">
         <button class="btn btn--point btn--lg">랜딩 주 CTA</button><button class="btn btn--secondary btn--lg">랜딩 보조</button><button class="btn btn--primary">화면 주 행동</button><button class="btn btn--secondary">보조 행동</button><button class="btn btn--primary btn--sm">상단 메뉴</button><button class="btn btn--ghost">조용한 행동</button><button class="btn btn--ghost-gray">회색 고스트</button><button class="btn btn--text">텍스트 버튼 →</button><button class="btn btn--primary" disabled>비활성</button>
+      </div>
+      <div class="g-row">
+        <button class="btn btn--primary btn--xl">가장 큰 버튼 (72)</button><button class="btn btn--primary btn--xl btn--arrow">시작하기</button><button class="btn btn--tonal btn--xl">Tonal 72</button>
       </div>
       <button class="btn btn--primary btn--block">거래 · 폼 주 행동 (block)</button>
     </section>
@@ -797,6 +800,17 @@ ${CALLOUT_USES.map((u) => `      <div class="g-grid-2" id="callout-plain-${u.pro
     </section>
 
     <section class="g-section">
+      <h2 class="text-heading-4">5-1. 그래프 · 세로 막대</h2><p class="text-body-2 g-muted g-note">.bar-chart &gt; .bar-chart__col &gt; .bar-chart__area &gt; .bar-chart__bar + .bar-chart__label + .bar-chart__sub (피그마 <a href="${figmaNode('chartBar')}" target="_blank" rel="noreferrer">3. Component › Chart/Bar</a>). 막대 위 두 모서리 radius/xs(4) · 아래는 각지게 — 가로축 선 위에 바로 선다. 두 색을 쌓으면 맨 위 조각만 둥글게. 둘째 줄(.bar-chart__sub — 해가 바뀌는 달의 연도)은 달 글자 가운데 아래 · 빈 칸에도 두어 높이를 맞춘다. 막대 폭 = 칸의 60% · 최대 24 · 그래프 높이 120</p>
+      ${[['Type = Single · 막대 하나 (data/blue)', 'bar-chart', false], ['Type = Stacked · 두 색 쌓기 — 위 brand/accent · 아래 data/blue · 사이 1 (색 · 사이는 쓰는 곳이 정한다)', 'bar-chart-stacked', true]].map(([label, id, stacked], i) => `
+      <p class="text-body-2 g-muted" style="margin:${i ? 'var(--spacing-xl)' : '0'} 0 var(--spacing-xs)">${label}</p>
+      <div class="wf-shell--form">
+        <div class="card card--outlined" style="padding:var(--spacing-sm) var(--spacing-xs) var(--spacing-xs)">
+          <div class="bar-chart" id="${id}">${[[12, 48], [1, 60], [2, 64], [3, 82], [4, 94], [5, 98], [6, 100], [7, 74], [8, 75], [9, 80], [10, 76], [11, 50]].map(([m, h]) => `<div class="bar-chart__col"><span class="bar-chart__area">${stacked ? `<i class="bar-chart__bar" style="height:${Math.round(h * 0.2)}%;background:var(--color-brand-accent);margin-bottom:1px"></i>` : ''}<i class="bar-chart__bar" style="height:${stacked ? Math.round(h * 0.75) : h}%"></i></span><span class="bar-chart__label">${m}월</span><span class="bar-chart__sub">${m === 1 ? '2027년' : ''}</span></div>`).join('')}</div>
+        </div>
+      </div>`).join('')}
+    </section>
+
+    <section class="g-section">
       <h2 class="text-heading-4">6. 배지 · 칩 · 진행 바</h2><p class="text-body-2 g-muted g-note">.badge · .chip.is-active · .progress</p>
       <div class="g-row"><span class="badge badge--primary">NEW</span><span class="badge badge--gray">마감</span><span class="badge badge--warning">모집 중</span><span class="badge badge--success">승인</span></div>
       <div class="chips"><button class="chip is-active">전체</button><button class="chip">태양광</button><button class="chip">풍력</button><button class="chip">ESS</button></div>
@@ -822,6 +836,7 @@ ${CALLOUT_USES.map((u) => `      <div class="g-grid-2" id="callout-plain-${u.pro
         <div class="field"><label class="field__label">날짜 · 시각 (예: 모집 시작)</label><div class="input-pair"><input class="input input--date" type="date" value="2026-06-27" aria-label="날짜"><select class="input input--select input--time" aria-label="시각">${TIME_OPTIONS}</select></div><span class="field__help">시각은 30분 간격 목록에서 고릅니다. 칸 어디를 눌러도 선택 창이 열립니다.</span></div>
         <div class="field"><label class="field__label">dropdown <span class="req">*</span></label><select class="input input--select"><option value="" selected disabled hidden>선택</option><option>공장/창고</option><option>상가</option><option>풀버전 다 노출시켜주세요 내용은 다 노출시켜주세요 풀버전 다 노출</option></select></div>
         <div class="field"><label class="field__label">작은 선택 상자 (높이 32)</label><select class="input input--select input--xs"><option>2026년</option><option>2025년</option></select></div>
+        <div class="field"><label class="field__label">작은 입력창 (높이 32) — 입력 전 · 입력함 · 오류 · 쓸 수 없음 · 읽기 전용</label><input class="input input--xs" placeholder="값"><input class="input input--xs" placeholder="값" value="값"><input class="input input--xs" placeholder="값" value="값" aria-invalid="true"><input class="input input--xs" placeholder="값" disabled><input class="input input--xs" value="값" readonly><span class="field__help">피그마 Input/Inner Height=32. 운영자 화면 · 표 안처럼 좁은 자리에 씁니다. 글자가 14라 휴대폰 화면의 주 입력칸에는 쓰지 않습니다(선택 상자는 16 그대로).</span></div>
         <div class="field"><label class="field__label">버튼이 안에 있는 입력창</label><div class="input-group"><input class="input" placeholder="인증번호 6자리"><button class="btn btn--secondary btn--xs" type="button">확인</button></div></div>
         <div class="field"><label class="field__label">지붕 면적 <span class="req">*</span></label><div class="input-unit"><input class="input" inputmode="numeric" placeholder="면적을 입력해 주세요"><span class="input-unit__text">평</span></div></div>
         <div class="field"><label class="field__label">dropdown (비활성)</label><select class="input input--select" disabled><option selected>선택</option></select></div>

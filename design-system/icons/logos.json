@@ -1,5 +1,5 @@
 {
-  "$version": "피그마 기준 v1.0 · 261118 (2026.11.18)",
+  "$version": "피그마 기준 v1.0 · 261224 (2026.12.24)",
   "$description": "피그마 2. Element › Icon_Logo 의 로고 목록. 피그마에서 내보낸 생성물 — 손으로 고치지 않는다. SVG 는 이 폴더의 logo/<이름>.svg",
   "$source": {
     "fileKey": "tXPHUuCgrV3o1STFl7kcvI",
@@ -57,6 +57,14 @@
       "count": 100,
       "exported": "2026-12-17",
       "note": "지름 40 원. 회사 50 × 모드(Light · Dark) = 100개. 같은 심볼을 쓰는 은행 · 증권사는 하나로 묶음 — 들어 있는 회사는 아이콘마다 괄호 안에 적음(예: KB = KB국민은행 · KB증권). Dark 는 토스뱅크 · 유진 · 상상인 · 다올 4개만 다르고 나머지는 Light 와 같은 그림. 토스뱅크 · iM · 새마을금고 · 유안타 · 유진 · 키움 · 상상인 · 신영 · 카카오페이 · 다올은 SVG 안에 그림 파일이 들어 있음. HSBC · DB · 씨티는 로고 그림 대신 흰 프리텐다드 Bold 글자(씨티는 2026-12-17에 바꿈). 왓핀 은행 고르기 창에 쓰려고 만든 것"
+    },
+    {
+      "label": "기부단체 로고 (원형)",
+      "product": "common",
+      "set": "Icon/40/ic_donationlogo_circle",
+      "count": 2,
+      "exported": "2026-12-23",
+      "note": "지름 40 원. 은행 · 증권 로고 (원형)과 같은 꼴 — 빅웨이브 원본 그라데이션 원 + 협력사 로고 빅웨이브 흰색판 심볼(26). 단체 × 모드(Light · Dark), Dark 는 Light 와 같은 그림. 왓핀 기부 단체 고르기 칸(로고 24)에 씀"
     }
   ],
   "logos": [
@@ -1950,6 +1958,28 @@
       "width": 40,
       "height": 40,
       "file": "logo/ic_banklogo_circle_kyobosbi_dark.svg",
+      "dark": true
+    },
+    {
+      "id": "4637:19",
+      "group": "기부단체 로고 (원형)",
+      "product": "common",
+      "name": "ic_donationlogo_circle_bigwave_light",
+      "figma": "Icon/40/ic_donationlogo_circle · 회사=빅웨이브, 모드=Light (기후변화청년모임 빅웨이브)",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_donationlogo_circle_bigwave_light.svg",
+      "dark": false
+    },
+    {
+      "id": "4637:36",
+      "group": "기부단체 로고 (원형)",
+      "product": "common",
+      "name": "ic_donationlogo_circle_bigwave_dark",
+      "figma": "Icon/40/ic_donationlogo_circle · 회사=빅웨이브, 모드=Dark (기후변화청년모임 빅웨이브)",
+      "width": 40,
+      "height": 40,
+      "file": "logo/ic_donationlogo_circle_bigwave_dark.svg",
       "dark": true
     }
   ]
